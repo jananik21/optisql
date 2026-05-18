@@ -1,0 +1,62 @@
+.execution-plan-tree {
+  --plan-indent: 1.25rem;
+}
+
+.execution-plan-node {
+  position: relative;
+}
+
+.execution-plan-node__children {
+  margin-left: var(--plan-indent);
+  padding-left: 0.75rem;
+  border-left: 1px solid var(--plan-connector, #2a3441);
+}
+
+.execution-plan-node__header {
+  display: flex;
+  width: 100%;
+  align-items: flex-start;
+  gap: 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px solid transparent;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.execution-plan-node__header:hover {
+  background-color: rgba(28, 36, 48, 0.6);
+  border-color: #2a3441;
+}
+
+.execution-plan-node__toggle {
+  margin-top: 0.125rem;
+  flex-shrink: 0;
+  color: #64748b;
+}
+
+.execution-plan-node__toggle--hidden {
+  visibility: hidden;
+}
+
+.execution-plan-node__body {
+  min-width: 0;
+  flex: 1;
+}
+
+.execution-plan-node__metrics {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.625rem;
+}
+
+@media (min-width: 640px) {
+  .execution-plan-node__metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.execution-plan-viz__scroll {
+  max-height: min(70vh, 640px);
+  overflow: auto;
+}

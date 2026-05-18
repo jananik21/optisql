@@ -1,0 +1,41 @@
+.query-editor__surface {
+  position: relative;
+  height: min(50vh, 420px);
+  min-height: 220px;
+  width: 100%;
+}
+
+@media (min-width: 1024px) {
+  .query-editor__surface {
+    height: min(55vh, 480px);
+    min-height: 280px;
+  }
+}
+
+.query-editor__surface .monaco-editor,
+.query-editor__surface .monaco-editor .overflow-guard {
+  border-radius: 0;
+}
+
+.query-editor__placeholder {
+  position: absolute;
+  top: 12px;
+  left: 64px;
+  z-index: 1;
+  pointer-events: none;
+  font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+  font-size: 14px;
+  line-height: 22px;
+  color: #475569;
+  white-space: pre-wrap;
+}
+
+.query-editor__loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: inherit;
+  font-size: 0.875rem;
+  color: #64748b;
+}
