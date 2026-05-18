@@ -1,0 +1,16 @@
+spring:
+  ai:
+    model:
+      chat: none
+    ollama:
+      enabled: false
+      chat:
+        options:
+          model: deepseek-coder:latest
+
+optisql:
+  ai:
+    enabled: false
+  explain:
+    postgresql:
+      enabled: false

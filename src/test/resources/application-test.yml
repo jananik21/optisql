@@ -1,0 +1,10 @@
+spring:
+  config:
+    activate:
+      on-profile: test
+
+optisql:
+  explain:
+    postgresql:
+      enabled: false
+      use-novopay-master-datasource: false

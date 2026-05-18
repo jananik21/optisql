@@ -1,0 +1,27 @@
+[
+  {
+    "Plan": {
+      "Node Type": "Seq Scan",
+      "Relation Name": "users",
+      "Startup Cost": 0.0,
+      "Total Cost": 180.5,
+      "Plan Rows": 1000,
+      "Actual Rows": 1000,
+      "Plans": [
+        {
+          "Node Type": "Hash Join",
+          "Parent Relationship": "Outer",
+          "Plans": [
+            {
+              "Node Type": "Index Scan",
+              "Relation Name": "orders",
+              "Actual Rows": 250
+            }
+          ]
+        }
+      ]
+    },
+    "Planning Time": 0.42,
+    "Execution Time": 15.75
+  }
+]
